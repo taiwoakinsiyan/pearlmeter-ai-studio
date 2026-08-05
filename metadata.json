@@ -1,0 +1,6 @@
+{
+  "name": "Pearlmeter",
+  "description": "Landing page for Pearlmeter, a teeth whitening shade tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
